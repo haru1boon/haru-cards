@@ -102,20 +102,6 @@
   "published_at": "2026-11-30T12:54:26+09:00"
  },
  {
-  "id": "14_daiso",
-  "publish_at": "2026-12-01T11:55:00+09:00",
-  "media": [
-   "https://raw.githubusercontent.com/haru1boon/haru-cards/a53ebb05fcabdeb0e1a2df1f1e419440269e91e9/w2_14_daiso/01.png",
-   "https://raw.githubusercontent.com/haru1boon/haru-cards/a53ebb05fcabdeb0e1a2df1f1e419440269e91e9/w2_14_daiso/02.png",
-   "https://raw.githubusercontent.com/haru1boon/haru-cards/a53ebb05fcabdeb0e1a2df1f1e419440269e91e9/w2_14_daiso/03.png",
-   "https://raw.githubusercontent.com/haru1boon/haru-cards/a53ebb05fcabdeb0e1a2df1f1e419440269e91e9/w2_14_daiso/04.png",
-   "https://raw.githubusercontent.com/haru1boon/haru-cards/a53ebb05fcabdeb0e1a2df1f1e419440269e91e9/w2_14_daiso/05.png",
-   "https://raw.githubusercontent.com/haru1boon/haru-cards/a53ebb05fcabdeb0e1a2df1f1e419440269e91e9/w2_14_daiso/06.png"
-  ],
-  "caption": "원가가 올라도 다이소엔 6,000원짜리가 안 생김\n\n다이소 물건 가격은 500원부터 5,000원까지 6단계. 원가가 올라도 5,000원을 넘기지 않음.\n다이소는 앞으로도 5,000원 넘는 상품을 팔 계획이 없다고 밝혔고, 대신 같은 가격 안에서 화장품·생활가전 같은 걸 늘리는 중.\n\n상한선이 있으면 가격표를 안 봐도 되는 가게가 됨.\n'아무거나 집어도 5천 원 이하'라는 믿음이 사람을 계속 오게 함.\n\n대신 값을 못 올리니 매출을 늘리려면 더 많이 팔아야 함.\n작년 매출은 4조 5천억 원을 넘었는데, 손님을 늘리는 쪽으로 키운 결과임.\n\n사람들이 다시 오는 이유는 싼 가격보다 예측 가능한 가격임.\n오래 가는 가게는 손님이 계산기를 안 두드리게 만듦.\n\n출처: 다음뉴스 스페셜리포트, 비즈워치, LS증권 분석\n표지 사진: Wikimedia Commons (CC BY-SA 3.0)\n\n#다이소 #균일가 #가격전략 #유통 #가성비 #소비습관 #브랜드전략 #브랜드스토리 #경제상식 #경제공부 #재테크 #하루1분부자연습",
-  "status": "hold"
- },
- {
   "id": "sj_ep2",
   "publish_at": "2026-12-02T08:00:00+09:00",
   "media": [
@@ -131,7 +117,7 @@
  },
  {
   "id": "15_trade",
-  "publish_at": "2026-12-02T11:55:00+09:00",
+  "publish_at": "2026-12-02T11:30:00+09:00",
   "media": [
    "https://raw.githubusercontent.com/haru1boon/haru-cards/9f0e412f3c6e3ed900d612059c3d3905e97b14d9/w3_15_trade/01.png",
    "https://raw.githubusercontent.com/haru1boon/haru-cards/9f0e412f3c6e3ed900d612059c3d3905e97b14d9/w3_15_trade/02.png",
@@ -145,7 +131,7 @@
  },
  {
   "id": "16_bankwords",
-  "publish_at": "2026-12-03T11:55:00+09:00",
+  "publish_at": "2026-12-03T11:30:00+09:00",
   "media": [
    "https://raw.githubusercontent.com/haru1boon/haru-cards/9f0e412f3c6e3ed900d612059c3d3905e97b14d9/w3_16_bankwords/01.png",
    "https://raw.githubusercontent.com/haru1boon/haru-cards/9f0e412f3c6e3ed900d612059c3d3905e97b14d9/w3_16_bankwords/02.png",
@@ -159,7 +145,7 @@
  },
  {
   "id": "17_netflix",
-  "publish_at": "2026-12-04T11:55:00+09:00",
+  "publish_at": "2026-12-04T11:30:00+09:00",
   "media": [
    "https://raw.githubusercontent.com/haru1boon/haru-cards/9f0e412f3c6e3ed900d612059c3d3905e97b14d9/w3_17_netflix/01.png",
    "https://raw.githubusercontent.com/haru1boon/haru-cards/9f0e412f3c6e3ed900d612059c3d3905e97b14d9/w3_17_netflix/02.png",
@@ -173,7 +159,7 @@
  },
  {
   "id": "18_realrate",
-  "publish_at": "2026-12-05T11:55:00+09:00",
+  "publish_at": "2026-12-05T11:30:00+09:00",
   "media": [
    "https://raw.githubusercontent.com/haru1boon/haru-cards/9f0e412f3c6e3ed900d612059c3d3905e97b14d9/w3_18_realrate/01.png",
    "https://raw.githubusercontent.com/haru1boon/haru-cards/9f0e412f3c6e3ed900d612059c3d3905e97b14d9/w3_18_realrate/02.png",
@@ -187,7 +173,7 @@
  },
  {
   "id": "19_wedding",
-  "publish_at": "2026-12-06T11:55:00+09:00",
+  "publish_at": "2026-12-06T11:30:00+09:00",
   "media": [
    "https://raw.githubusercontent.com/haru1boon/haru-cards/9f0e412f3c6e3ed900d612059c3d3905e97b14d9/w3_19_wedding/01.png",
    "https://raw.githubusercontent.com/haru1boon/haru-cards/9f0e412f3c6e3ed900d612059c3d3905e97b14d9/w3_19_wedding/02.png",
@@ -201,7 +187,7 @@
  },
  {
   "id": "20_earnwords",
-  "publish_at": "2026-12-07T11:55:00+09:00",
+  "publish_at": "2026-12-07T11:30:00+09:00",
   "media": [
    "https://raw.githubusercontent.com/haru1boon/haru-cards/9f0e412f3c6e3ed900d612059c3d3905e97b14d9/w3_20_earnwords/01.png",
    "https://raw.githubusercontent.com/haru1boon/haru-cards/9f0e412f3c6e3ed900d612059c3d3905e97b14d9/w3_20_earnwords/02.png",
@@ -215,7 +201,7 @@
  },
  {
   "id": "21_costcocard",
-  "publish_at": "2026-12-08T11:55:00+09:00",
+  "publish_at": "2026-12-08T11:30:00+09:00",
   "media": [
    "https://raw.githubusercontent.com/haru1boon/haru-cards/9f0e412f3c6e3ed900d612059c3d3905e97b14d9/w3_21_costcocard/01.png",
    "https://raw.githubusercontent.com/haru1boon/haru-cards/9f0e412f3c6e3ed900d612059c3d3905e97b14d9/w3_21_costcocard/02.png",
@@ -267,6 +253,20 @@
    "https://raw.githubusercontent.com/haru1boon/haru-cards/f64a8796861ab5bf2759c4e3006b8e70348e616d/sj_ep5/06.png"
   ],
   "caption": "돈 버는 방법 수집합니다\n남들은 어떻게 돈벌까? EP.5 전자책·PDF 판매\n\n전자책으로 돈 버는 방법은 두 가지.\n내 노하우를 PDF로 써서 팔거나, 출판사 종이책을 전자책으로 만들어 주거나.\n\n2017년부터 전자책을 만들어 온 편집자는 이제 한 달에 1000만 원가량 번다고 함.\n첫 6개월은 월 1~2권밖에 못 했지만 '제값 받는 퀄리티'로 입소문이 나서\n2023년엔 월평균 21권을 만들었음. 평소엔 하루 5~6시간 일함.\n\n직접 써서 파는 작가들은 첫 달 16만 원, 채널이 있으면 월 20~30만 원 정도부터 시작.\n'전자책으로 월 수백' 같은 고액 부업 강의는 조심.\n\n지금 하고 있는 부업이나 투잡 있으면 DM으로 알려줘. 얼마 버는지, 뭐가 힘든지 솔직한 얘기면 더 좋음. (익명 보장)\n\n출처: 한국경제(2024.11), 원티드(2023.8), 데일리안(2022.8), 한국소비자원·뉴시스(2026.2)\n사진 출처: Startup Stock Photos / StockSnap (CC0)\n\n#남들은어떻게돈벌까 #부업 #투잡 #전자책 #전자책부업 #PDF판매 #N잡 #하루1분부자연습",
+  "status": "pending"
+ },
+ {
+  "id": "14_daiso",
+  "publish_at": "2026-12-23T11:30:00+09:00",
+  "media": [
+   "https://raw.githubusercontent.com/haru1boon/haru-cards/a53ebb05fcabdeb0e1a2df1f1e419440269e91e9/w2_14_daiso/01.png",
+   "https://raw.githubusercontent.com/haru1boon/haru-cards/a53ebb05fcabdeb0e1a2df1f1e419440269e91e9/w2_14_daiso/02.png",
+   "https://raw.githubusercontent.com/haru1boon/haru-cards/a53ebb05fcabdeb0e1a2df1f1e419440269e91e9/w2_14_daiso/03.png",
+   "https://raw.githubusercontent.com/haru1boon/haru-cards/a53ebb05fcabdeb0e1a2df1f1e419440269e91e9/w2_14_daiso/04.png",
+   "https://raw.githubusercontent.com/haru1boon/haru-cards/a53ebb05fcabdeb0e1a2df1f1e419440269e91e9/w2_14_daiso/05.png",
+   "https://raw.githubusercontent.com/haru1boon/haru-cards/a53ebb05fcabdeb0e1a2df1f1e419440269e91e9/w2_14_daiso/06.png"
+  ],
+  "caption": "원가가 올라도 다이소엔 6,000원짜리가 안 생김\n\n다이소 물건 가격은 500원부터 5,000원까지 6단계. 원가가 올라도 5,000원을 넘기지 않음.\n다이소는 앞으로도 5,000원 넘는 상품을 팔 계획이 없다고 밝혔고, 대신 같은 가격 안에서 화장품·생활가전 같은 걸 늘리는 중.\n\n상한선이 있으면 가격표를 안 봐도 되는 가게가 됨.\n'아무거나 집어도 5천 원 이하'라는 믿음이 사람을 계속 오게 함.\n\n대신 값을 못 올리니 매출을 늘리려면 더 많이 팔아야 함.\n작년 매출은 4조 5천억 원을 넘었는데, 손님을 늘리는 쪽으로 키운 결과임.\n\n사람들이 다시 오는 이유는 싼 가격보다 예측 가능한 가격임.\n오래 가는 가게는 손님이 계산기를 안 두드리게 만듦.\n\n출처: 다음뉴스 스페셜리포트, 비즈워치, LS증권 분석\n표지 사진: Wikimedia Commons (CC BY-SA 3.0)\n\n#다이소 #균일가 #가격전략 #유통 #가성비 #소비습관 #브랜드전략 #브랜드스토리 #경제상식 #경제공부 #재테크 #하루1분부자연습",
   "status": "pending"
  }
 ]

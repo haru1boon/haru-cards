@@ -1,4 +1,4 @@
-﻿"""인스타 공식 API(Instagram Login)로 캐러셀 게시 + 예약 큐 실행
+"""인스타 공식 API(Instagram Login)로 캐러셀 게시 + 예약 큐 실행
 
 토큰: 같은 폴더의 ig_token.txt (사용자가 직접 붙여넣음, 다른 곳에 복사하지 말 것)
 큐:   같은 폴더의 ig_queue.json
